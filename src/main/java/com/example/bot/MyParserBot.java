@@ -17,6 +17,10 @@ import java.time.LocalDateTime;
 import java.util.*;
 import java.util.concurrent.ConcurrentHashMap;
 
+
+
+
+
 public class MyParserBot extends TelegramLongPollingBot {
 
     private final SecretManager secretManager;
@@ -451,7 +455,10 @@ public class MyParserBot extends TelegramLongPollingBot {
 
     @Override
     public String getBotToken() {
-        // Возьми из secretManager (не хардкодь!)
-        return "8295601644:AAHN6OJKOinNWhy-HoaU_g9IIgic23nbMoQ";
+        String telegramKey = System.getenv("TELEGRAM_KEY");
+        if (telegramKey == null) {
+            throw new RuntimeException("Telegram Key Token is not found in env");
+        }
+        return telegramKey;
     }
 }
