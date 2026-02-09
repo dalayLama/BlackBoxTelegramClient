@@ -1,10 +1,11 @@
 package com.jimbeam.blackbox.bot.config;
 
 import com.jimbeam.blackbox.bot.MyParserBot;
-import com.example.bot.server.ResourceManager;
-import com.example.bot.server.SecretManager;
-import com.example.bot.server.UserManager;
+import com.jimbeam.blackbox.bot.server.ResourceManager;
+import com.jimbeam.blackbox.bot.server.SecretManager;
+import com.jimbeam.blackbox.bot.server.UserManager;
 import com.jimbeam.blackbox.bot.BlackBoxBotApplication;
+import com.jimbeam.blackbox.server.restclient.AuthApiClient;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.context.annotation.Bean;
@@ -20,8 +21,8 @@ public class TelegramBotConfiguration {
     private Logger logger = LoggerFactory.getLogger(BlackBoxBotApplication.class);
 
     @Bean
-    public UserManager getUserManger() {
-        return new UserManager();
+    public UserManager getUserManger(AuthApiClient authApiClient) {
+        return new UserManager(authApiClient);
     }
 
     @Bean

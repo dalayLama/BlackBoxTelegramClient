@@ -1,6 +1,5 @@
-package com.example.bot.server.objects;
+package com.jimbeam.blackbox.bot.server.objects;
 
-import java.time.LocalDateTime;
 import java.time.OffsetDateTime;
 import java.util.Objects;
 import java.util.UUID;

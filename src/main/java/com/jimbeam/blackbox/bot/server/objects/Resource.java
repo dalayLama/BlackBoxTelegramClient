@@ -1,4 +1,4 @@
-package com.example.bot.server.objects;
+package com.jimbeam.blackbox.bot.server.objects;
 
 import java.util.Objects;
 import java.util.UUID;

@@ -1,4 +1,4 @@
-package com.example.bot.server.objects;
+package com.jimbeam.blackbox.bot.server.objects;
 
 import java.time.LocalDateTime;
 import java.util.Objects;
@@ -6,12 +6,22 @@ import java.util.Objects;
 public class User {
     private Long userId;
     private String name;
+    private String email;
+    private String password;
     private LocalDateTime dateRegistred;
 
-    public User( Long id, String userName, LocalDateTime now) {
+
+
+    public User(Long id, String userName, String email, String password, LocalDateTime now) {
         this.userId = id;
         this.name = userName;
+        this.email = email;
+        this.password = password;
         this.dateRegistred = now;
+    }
+
+    public String getEmail() {
+        return email;
     }
 
     public Long getUserId() {

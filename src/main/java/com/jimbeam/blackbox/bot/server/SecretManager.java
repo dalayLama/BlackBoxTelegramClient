@@ -1,6 +1,6 @@
-package com.example.bot.server;
+package com.jimbeam.blackbox.bot.server;
 
-import com.example.bot.server.objects.Secret;
+import com.jimbeam.blackbox.bot.server.objects.Secret;
 
 import java.util.Map;
 import java.util.UUID;

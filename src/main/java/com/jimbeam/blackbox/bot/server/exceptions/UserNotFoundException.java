@@ -1,4 +1,4 @@
-package com.example.bot.server.exceptions;
+package com.jimbeam.blackbox.bot.server.exceptions;
 
 public class UserNotFoundException extends RuntimeException{
     public UserNotFoundException(String errorMessage) {
